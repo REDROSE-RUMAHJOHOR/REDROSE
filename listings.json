@@ -1,0 +1,740 @@
+[
+ {
+  "id": "jalan-serindit",
+  "driveFolderId": "1TqHUCGcTyofEzcLMLbPRaLo4C9pjbV8Y",
+  "tag": "NEW",
+  "harga": 390000,
+  "nilaiPasaran": 430000,
+  "jenis": "Double Storey Terrace",
+  "jalan": "Jalan Serindit",
+  "taman": "Taman Scientex",
+  "kawasan": "Pasir Gudang",
+  "bilik": 3,
+  "bilikAir": 2,
+  "kp": null,
+  "tanah": "16′ × 60′",
+  "pegangan": "Freehold",
+  "lot": "Non-Bumi Lot",
+  "nota": "Intermediate lot · sold as is",
+  "photos": [
+   {
+    "src": "images/jalan-serindit/01.jpg",
+    "caption": "Living room"
+   },
+   {
+    "src": "images/jalan-serindit/02.jpg",
+    "caption": "Front of house"
+   },
+   {
+    "src": "images/jalan-serindit/03.jpg",
+    "caption": "Living room, view to staircase"
+   },
+   {
+    "src": "images/jalan-serindit/04.jpg",
+    "caption": "Living room, front door side"
+   },
+   {
+    "src": "images/jalan-serindit/05.jpg",
+    "caption": "Staircase and living area"
+   },
+   {
+    "src": "images/jalan-serindit/06.jpg",
+    "caption": "Bedroom"
+   },
+   {
+    "src": "images/jalan-serindit/07.jpg",
+    "caption": "Bedroom with wardrobe"
+   },
+   {
+    "src": "images/jalan-serindit/08.jpg",
+    "caption": "Bedroom"
+   },
+   {
+    "src": "images/jalan-serindit/09.jpg",
+    "caption": "Staircase"
+   },
+   {
+    "src": "images/jalan-serindit/10.jpg",
+    "caption": "Upstairs landing"
+   },
+   {
+    "src": "images/jalan-serindit/11.jpg",
+    "caption": "Upstairs landing"
+   },
+   {
+    "src": "images/jalan-serindit/12.jpg",
+    "caption": "Porch"
+   },
+   {
+    "src": "images/jalan-serindit/13.jpg",
+    "caption": "Kitchen"
+   },
+   {
+    "src": "images/jalan-serindit/14.jpg",
+    "caption": "Kitchen"
+   },
+   {
+    "src": "images/jalan-serindit/15.jpg",
+    "caption": "Dining area by the kitchen"
+   },
+   {
+    "src": "images/jalan-serindit/16.jpg",
+    "caption": "Back area"
+   },
+   {
+    "src": "images/jalan-serindit/17.jpg",
+    "caption": "Bathroom"
+   },
+   {
+    "src": "images/jalan-serindit/18.jpg",
+    "caption": "Toilet"
+   },
+   {
+    "src": "images/jalan-serindit/19.jpg",
+    "caption": "Under-stair storage"
+   },
+   {
+    "src": "images/jalan-serindit/20.jpg",
+    "caption": "Upstairs landing to bedrooms"
+   }
+  ]
+ },
+ {
+  "id": "jalan-56-taman-kluang-barat",
+  "driveFolderId": "1vJCIVJZTuct0xmv_J3JL_26L-_8-Eoav",
+  "tag": "NEW",
+  "harga": 165000,
+  "nilaiPasaran": 180000,
+  "jenis": "Double Storey (Low Cost)",
+  "jalan": "Jalan 56",
+  "taman": "Taman Kluang Barat",
+  "kawasan": "Kluang",
+  "bilik": 2,
+  "bilikAir": 1,
+  "kp": 1100,
+  "tanah": "728 sq ft",
+  "pegangan": "Freehold",
+  "lot": "Bumi Lot",
+  "photos": [
+   {
+    "src": "images/jalan-56-taman-kluang-barat/01.jpg",
+    "caption": "Front of house"
+   },
+   {
+    "src": "images/jalan-56-taman-kluang-barat/02.jpg",
+    "caption": "Living room"
+   },
+   {
+    "src": "images/jalan-56-taman-kluang-barat/03.jpg",
+    "caption": "Bedroom"
+   },
+   {
+    "src": "images/jalan-56-taman-kluang-barat/04.jpg",
+    "caption": "Bedroom"
+   },
+   {
+    "src": "images/jalan-56-taman-kluang-barat/05.jpg",
+    "caption": "Back of house"
+   },
+   {
+    "src": "images/jalan-56-taman-kluang-barat/06.jpg",
+    "caption": "Bathroom"
+   }
+  ]
+ },
+ {
+  "id": "rumah-pangsa-permas-07",
+  "driveFolderId": "1yS1YhDEOFwi_X9_XKlgC5AyZ3JvQjsXE",
+  "tag": "NEW",
+  "harga": 300000,
+  "nilaiPasaran": null,
+  "jenis": "Flat",
+  "jalan": "Rumah Pangsa Permas 07 (Ground Floor)",
+  "taman": "Permas Jaya",
+  "kawasan": "Johor Bahru",
+  "bilik": 3,
+  "bilikAir": 2,
+  "kp": 688,
+  "tanah": null,
+  "pegangan": "Freehold",
+  "lot": "Bumi Lot",
+  "nota": "Free fans, lights, 2 water heaters, table top & epoxy floor",
+  "photos": [
+   {
+    "src": "images/rumah-pangsa-permas-07/01.jpg",
+    "caption": "Kitchen, view to living hall"
+   },
+   {
+    "src": "images/rumah-pangsa-permas-07/02.jpg",
+    "caption": "Living hall"
+   },
+   {
+    "src": "images/rumah-pangsa-permas-07/03.jpg",
+    "caption": "Living hall, main door"
+   },
+   {
+    "src": "images/rumah-pangsa-permas-07/04.jpg",
+    "caption": "Hallway to bedrooms"
+   },
+   {
+    "src": "images/rumah-pangsa-permas-07/05.jpg",
+    "caption": "Bedroom"
+   },
+   {
+    "src": "images/rumah-pangsa-permas-07/06.jpg",
+    "caption": "Bedroom"
+   },
+   {
+    "src": "images/rumah-pangsa-permas-07/07.jpg",
+    "caption": "Bedroom"
+   },
+   {
+    "src": "images/rumah-pangsa-permas-07/08.jpg",
+    "caption": "Small room"
+   },
+   {
+    "src": "images/rumah-pangsa-permas-07/09.jpg",
+    "caption": "Bathroom (shower)"
+   },
+   {
+    "src": "images/rumah-pangsa-permas-07/10.jpg",
+    "caption": "Toilet"
+   },
+   {
+    "src": "images/rumah-pangsa-permas-07/11.jpg",
+    "caption": "Utility area"
+   }
+  ]
+ },
+ {
+  "id": "jalan-kemboja-18",
+  "driveFolderId": "1bMQ1WcsDSLxp36Oz_eN6_IbESGnD7HkB",
+  "tag": "NEW",
+  "harga": 480000,
+  "nilaiPasaran": 550000,
+  "jenis": "Double Storey Terrace",
+  "jalan": "Jalan Kemboja 18",
+  "taman": "Taman Bestari Perdana",
+  "kawasan": "Pasir Gudang",
+  "bilik": 4,
+  "bilikAir": 3,
+  "kp": null,
+  "tanah": "18′ × 65′",
+  "pegangan": "Freehold",
+  "lot": "Bumi Lot",
+  "nota": "Original condition (not renovated)",
+  "photos": [
+   {
+    "src": "images/jalan-kemboja-18/01.jpg",
+    "caption": "Living hall, view to kitchen"
+   },
+   {
+    "src": "images/jalan-kemboja-18/02.jpg",
+    "caption": "Front of house and porch"
+   },
+   {
+    "src": "images/jalan-kemboja-18/03.jpg",
+    "caption": "Master bedroom"
+   },
+   {
+    "src": "images/jalan-kemboja-18/04.jpg",
+    "caption": "Bedroom"
+   },
+   {
+    "src": "images/jalan-kemboja-18/05.jpg",
+    "caption": "Bedroom"
+   },
+   {
+    "src": "images/jalan-kemboja-18/06.jpg",
+    "caption": "Bedroom"
+   },
+   {
+    "src": "images/jalan-kemboja-18/07.jpg",
+    "caption": "Bedroom"
+   },
+   {
+    "src": "images/jalan-kemboja-18/08.jpg",
+    "caption": "Living hall window to porch"
+   },
+   {
+    "src": "images/jalan-kemboja-18/09.jpg",
+    "caption": "Staircase"
+   },
+   {
+    "src": "images/jalan-kemboja-18/10.jpg",
+    "caption": "Upstairs doors"
+   },
+   {
+    "src": "images/jalan-kemboja-18/11.jpg",
+    "caption": "Bathroom"
+   },
+   {
+    "src": "images/jalan-kemboja-18/12.jpg",
+    "caption": "Bathroom"
+   },
+   {
+    "src": "images/jalan-kemboja-18/13.jpg",
+    "caption": "Front gate"
+   },
+   {
+    "src": "images/jalan-kemboja-18/14.jpg",
+    "caption": "House from the street"
+   },
+   {
+    "src": "images/jalan-kemboja-18/15.jpg",
+    "caption": "Side of porch"
+   },
+   {
+    "src": "images/jalan-kemboja-18/16.jpg",
+    "caption": "Street view"
+   },
+   {
+    "src": "images/jalan-kemboja-18/17.jpg",
+    "caption": "Open field opposite"
+   }
+  ]
+ },
+ {
+  "id": "jalan-rajawali-16",
+  "driveFolderId": "12-V0_-ALLc1gUHAq_k4oxVX60HZ9B8Za",
+  "tag": "NEW",
+  "harga": 278000,
+  "nilaiPasaran": 300000,
+  "jenis": "Double Storey Terrace",
+  "jalan": "Jalan Rajawali 16",
+  "taman": "Taman Tanjung Gading",
+  "kawasan": "Muar",
+  "bilik": 3,
+  "bilikAir": 2,
+  "kp": 770,
+  "tanah": null,
+  "pegangan": "Freehold",
+  "lot": "Non-Bumi Lot",
+  "nota": "Fully extended with balcony",
+  "photos": [
+   {
+    "src": "images/jalan-rajawali-16/01.jpg",
+    "caption": "Living and dining area"
+   },
+   {
+    "src": "images/jalan-rajawali-16/02.jpg",
+    "caption": "Front of house"
+   },
+   {
+    "src": "images/jalan-rajawali-16/03.jpg",
+    "caption": "Bedroom"
+   },
+   {
+    "src": "images/jalan-rajawali-16/04.jpg",
+    "caption": "Bedroom with air-conditioning"
+   },
+   {
+    "src": "images/jalan-rajawali-16/05.jpg",
+    "caption": "Bedroom"
+   },
+   {
+    "src": "images/jalan-rajawali-16/06.jpg",
+    "caption": "Balcony"
+   },
+   {
+    "src": "images/jalan-rajawali-16/07.jpg",
+    "caption": "Staircase"
+   },
+   {
+    "src": "images/jalan-rajawali-16/08.jpg",
+    "caption": "Kitchen (extended)"
+   },
+   {
+    "src": "images/jalan-rajawali-16/09.jpg",
+    "caption": "Upstairs hallway to balcony"
+   },
+   {
+    "src": "images/jalan-rajawali-16/10.jpg",
+    "caption": "Back hallway and wash area"
+   }
+  ]
+ },
+ {
+  "id": "jalan-sri-perkasa-1-1",
+  "driveFolderId": "1NVRQGRxkIYCQ_Wd74xFT-B-MMIbL2zId",
+  "tag": "NEW",
+  "harga": 170000,
+  "nilaiPasaran": 190000,
+  "jenis": "Flat",
+  "jalan": "Jalan Sri Perkasa 1/1 (Block A, Level 4)",
+  "taman": "Taman Tampoi Utama",
+  "kawasan": "Johor Bahru",
+  "bilik": 2,
+  "bilikAir": 1,
+  "kp": 520,
+  "tanah": null,
+  "pegangan": "Leasehold",
+  "lot": "Bumi Lot",
+  "nota": "Sold as is",
+  "photos": [
+   {
+    "src": "images/jalan-sri-perkasa-1-1/01.jpg",
+    "caption": "Living hall"
+   },
+   {
+    "src": "images/jalan-sri-perkasa-1-1/02.jpg",
+    "caption": "Block A exterior"
+   },
+   {
+    "src": "images/jalan-sri-perkasa-1-1/03.jpg",
+    "caption": "Bedroom"
+   },
+   {
+    "src": "images/jalan-sri-perkasa-1-1/04.jpg",
+    "caption": "Bedroom"
+   },
+   {
+    "src": "images/jalan-sri-perkasa-1-1/05.jpg",
+    "caption": "Bedroom, another angle"
+   },
+   {
+    "src": "images/jalan-sri-perkasa-1-1/06.jpg",
+    "caption": "Bedroom doorway"
+   },
+   {
+    "src": "images/jalan-sri-perkasa-1-1/07.jpg",
+    "caption": "Kitchen area"
+   },
+   {
+    "src": "images/jalan-sri-perkasa-1-1/08.jpg",
+    "caption": "Grounds beside the block"
+   },
+   {
+    "src": "images/jalan-sri-perkasa-1-1/09.jpg",
+    "caption": "Walkway and parking"
+   },
+   {
+    "src": "images/jalan-sri-perkasa-1-1/10.jpg",
+    "caption": "Neighbouring blocks and parking"
+   }
+  ]
+ },
+ {
+  "id": "amber-hills-pulai-indah",
+  "driveFolderId": "17NiUlNB-F9HCMTAB_0ttzxosB9ISXaea",
+  "tag": "NEW",
+  "harga": 600000,
+  "nilaiPasaran": 650000,
+  "jenis": "Single Storey Cluster",
+  "jalan": "Amber Hills (End Lot)",
+  "taman": "Pulai Indah",
+  "kawasan": "Kangkar Pulai",
+  "bilik": 3,
+  "bilikAir": 2,
+  "kp": 2080,
+  "tanah": null,
+  "pegangan": "Leasehold",
+  "lot": "Bumi Lot",
+  "nota": "Gated & guarded · renovated · ready for viewing",
+  "photos": [
+   {
+    "src": "images/amber-hills-pulai-indah/01.jpg",
+    "caption": "Extended wet kitchen with cabinets"
+   },
+   {
+    "src": "images/amber-hills-pulai-indah/02.jpg",
+    "caption": "Front of house, end lot with lawn"
+   },
+   {
+    "src": "images/amber-hills-pulai-indah/03.jpg",
+    "caption": "Tiled car porch"
+   },
+   {
+    "src": "images/amber-hills-pulai-indah/04.jpg",
+    "caption": "Side veranda and garden"
+   },
+   {
+    "src": "images/amber-hills-pulai-indah/05.jpg",
+    "caption": "Dry kitchen with island"
+   },
+   {
+    "src": "images/amber-hills-pulai-indah/06.jpg",
+    "caption": "Master bedroom with attached bathroom"
+   },
+   {
+    "src": "images/amber-hills-pulai-indah/07.jpg",
+    "caption": "Bedroom"
+   },
+   {
+    "src": "images/amber-hills-pulai-indah/08.jpg",
+    "caption": "Bedroom"
+   },
+   {
+    "src": "images/amber-hills-pulai-indah/09.jpg",
+    "caption": "Glass folding door to wet kitchen"
+   },
+   {
+    "src": "images/amber-hills-pulai-indah/10.jpg",
+    "caption": "Bathroom"
+   },
+   {
+    "src": "images/amber-hills-pulai-indah/11.jpg",
+    "caption": "Bathroom"
+   },
+   {
+    "src": "images/amber-hills-pulai-indah/12.jpg",
+    "caption": "Utility area"
+   }
+  ]
+ },
+ {
+  "id": "flat-tasek-64",
+  "driveFolderId": "1sHVkOx-Q4jVCyv7ppRj6rNx9e-hv-D7J",
+  "tag": "NEW",
+  "harga": 185000,
+  "nilaiPasaran": 200000,
+  "jenis": "Flat",
+  "jalan": "Flat Tasek 64 (Block K, Level 4)",
+  "taman": "Bandar Seri Alam",
+  "kawasan": "Masai",
+  "bilik": 3,
+  "bilikAir": 2,
+  "kp": 650,
+  "tanah": null,
+  "pegangan": "Freehold",
+  "lot": "Non-Bumi Lot",
+  "nota": "Low-cost flat",
+  "photos": [
+   {
+    "src": "images/flat-tasek-64/01.jpg",
+    "caption": "Living room"
+   },
+   {
+    "src": "images/flat-tasek-64/02.jpg",
+    "caption": "Block K exterior"
+   },
+   {
+    "src": "images/flat-tasek-64/03.jpg",
+    "caption": "Block K entrance"
+   },
+   {
+    "src": "images/flat-tasek-64/04.jpg",
+    "caption": "Block K and parking"
+   },
+   {
+    "src": "images/flat-tasek-64/05.jpg",
+    "caption": "Kitchen"
+   },
+   {
+    "src": "images/flat-tasek-64/06.jpg",
+    "caption": "Bedroom"
+   }
+  ]
+ },
+ {
+  "id": "jalan-pulai",
+  "driveFolderId": "1vyYKbV1gMgtEdj-TCt1-2awoZ3xUVl55",
+  "tag": "NEW",
+  "harga": 500000,
+  "nilaiPasaran": null,
+  "jenis": "Single Storey Terrace",
+  "jalan": "Jalan Pulai",
+  "taman": "Taman Bukit Tiram",
+  "kawasan": "Ulu Tiram",
+  "bilik": 3,
+  "bilikAir": 2,
+  "kp": 1540,
+  "tanah": "22′ × 70′",
+  "pegangan": null,
+  "lot": "International Lot",
+  "nota": "Renovated · kitchen fully extended with cabinets",
+  "photos": [
+   {
+    "src": "images/jalan-pulai/01.jpg",
+    "caption": "Living room"
+   },
+   {
+    "src": "images/jalan-pulai/02.jpg",
+    "caption": "Front of house"
+   },
+   {
+    "src": "images/jalan-pulai/03.jpg",
+    "caption": "Living room, main door"
+   },
+   {
+    "src": "images/jalan-pulai/04.jpg",
+    "caption": "Living and dining area"
+   },
+   {
+    "src": "images/jalan-pulai/05.jpg",
+    "caption": "Bedroom"
+   },
+   {
+    "src": "images/jalan-pulai/06.jpg",
+    "caption": "Kitchen with cabinets"
+   },
+   {
+    "src": "images/jalan-pulai/07.jpg",
+    "caption": "Bathroom"
+   }
+  ]
+ },
+ {
+  "id": "jalan-scientex-jaya-35",
+  "driveFolderId": "1n9q71sevwLOsiRfi5KO1Y8DmMRt7czCI",
+  "tag": "NEW",
+  "harga": 325000,
+  "nilaiPasaran": 350000,
+  "jenis": "Townhouse",
+  "jalan": "Jalan Scientex Jaya 35 (Upper Level)",
+  "taman": "Taman Scientex Senai",
+  "kawasan": "Senai",
+  "bilik": 3,
+  "bilikAir": 2,
+  "kp": 1000,
+  "tanah": null,
+  "pegangan": "Freehold",
+  "lot": "Bumi Lot",
+  "nota": "Title not yet perfected",
+  "photos": [
+   {
+    "src": "images/jalan-scientex-jaya-35/01.jpg",
+    "caption": "Living room"
+   },
+   {
+    "src": "images/jalan-scientex-jaya-35/02.jpg",
+    "caption": "Front of house (upper unit)"
+   },
+   {
+    "src": "images/jalan-scientex-jaya-35/03.jpg",
+    "caption": "Living room, view to dining area"
+   },
+   {
+    "src": "images/jalan-scientex-jaya-35/04.jpg",
+    "caption": "Master bedroom with wardrobe"
+   },
+   {
+    "src": "images/jalan-scientex-jaya-35/05.jpg",
+    "caption": "Master bedroom"
+   },
+   {
+    "src": "images/jalan-scientex-jaya-35/06.jpg",
+    "caption": "Kitchen with built-in oven"
+   },
+   {
+    "src": "images/jalan-scientex-jaya-35/07.jpg",
+    "caption": "Kitchen"
+   },
+   {
+    "src": "images/jalan-scientex-jaya-35/08.jpg",
+    "caption": "Bathroom"
+   },
+   {
+    "src": "images/jalan-scientex-jaya-35/09.jpg",
+    "caption": "Bathroom"
+   },
+   {
+    "src": "images/jalan-scientex-jaya-35/10.jpg",
+    "caption": "Laundry area"
+   },
+   {
+    "src": "images/jalan-scientex-jaya-35/11.jpg",
+    "caption": "Bedroom (used as playroom)"
+   },
+   {
+    "src": "images/jalan-scientex-jaya-35/12.jpg",
+    "caption": "Bedroom (used as playroom)"
+   },
+   {
+    "src": "images/jalan-scientex-jaya-35/13.jpg",
+    "caption": "Bedroom"
+   }
+  ]
+ },
+ {
+  "id": "flat-akasia",
+  "driveFolderId": "16zijacvMne5_1TBpA2trssHZQMk-oCuN",
+  "tag": "NEW",
+  "harga": 180000,
+  "nilaiPasaran": 200000,
+  "jenis": "Flat",
+  "jalan": "Flat Akasia (Level 1)",
+  "taman": "Taman Desa Cemerlang",
+  "kawasan": "Ulu Tiram",
+  "bilik": 2,
+  "bilikAir": 1,
+  "kp": 600,
+  "tanah": null,
+  "pegangan": "Freehold",
+  "lot": "Bumi Lot",
+  "nota": "Tenanted · viewing by arrangement",
+  "photos": [
+   {
+    "src": "images/flat-akasia/01.jpg",
+    "caption": "Living room"
+   },
+   {
+    "src": "images/flat-akasia/02.jpg",
+    "caption": "Building exterior"
+   },
+   {
+    "src": "images/flat-akasia/03.jpg",
+    "caption": "Kitchen"
+   },
+   {
+    "src": "images/flat-akasia/04.jpg",
+    "caption": "Bathroom"
+   }
+  ]
+ },
+ {
+  "id": "jalan-kancil",
+  "driveFolderId": "1Q4OlpSCvQUW-SJzXtioi1ufMbEijA3AF",
+  "tag": "NEW",
+  "harga": 400000,
+  "nilaiPasaran": 430000,
+  "jenis": "Single Storey Terrace",
+  "jalan": "Jalan Kancil",
+  "taman": "Taman Scientex",
+  "kawasan": "Pasir Gudang",
+  "bilik": 3,
+  "bilikAir": 2,
+  "kp": 1400,
+  "tanah": "20′ × 70′",
+  "pegangan": "Freehold",
+  "lot": "International Lot",
+  "photos": [
+   {
+    "src": "images/jalan-kancil/01.jpg",
+    "caption": "Living room"
+   },
+   {
+    "src": "images/jalan-kancil/02.jpg",
+    "caption": "Front of house"
+   },
+   {
+    "src": "images/jalan-kancil/03.jpg",
+    "caption": "Living room, view from the back"
+   },
+   {
+    "src": "images/jalan-kancil/04.jpg",
+    "caption": "Bedroom with bay window"
+   },
+   {
+    "src": "images/jalan-kancil/05.jpg",
+    "caption": "Bedroom"
+   },
+   {
+    "src": "images/jalan-kancil/06.jpg",
+    "caption": "Porch"
+   },
+   {
+    "src": "images/jalan-kancil/07.jpg",
+    "caption": "Hallway to kitchen"
+   },
+   {
+    "src": "images/jalan-kancil/08.jpg",
+    "caption": "Kitchen"
+   },
+   {
+    "src": "images/jalan-kancil/09.jpg",
+    "caption": "Bedroom"
+   }
+  ]
+ }
+]

@@ -1,0 +1,258 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>REDROSE — Homes for sale in Johor</title>
+<meta name="description" content="Your Property, Our Priority. Homes for sale in Johor from the REDROSE team.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="REDROSE">
+<meta property="og:title" content="REDROSE — Homes for sale in Johor">
+<meta property="og:description" content="Your Property, Our Priority. Browse our latest listings with photos, prices and details.">
+<meta property="og:image" content="https://stressx94.github.io/redrose/assets/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:url" content="https://stressx94.github.io/redrose/">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#140F0F">
+<link rel="icon" href="assets/favicon.png">
+<link rel="apple-touch-icon" href="assets/icon-180.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:#F6EFE6;color:#1A1414;font-family:'Plus Jakarta Sans',system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}
+a{color:#8E1B2E}
+.wrap{max-width:1200px;margin:0 auto;padding:0 20px}
+.serif{font-family:'DM Serif Display',Georgia,serif;font-weight:400}
+header.top{background:#140F0F}
+header.top .wrap{display:flex;align-items:center;justify-content:space-between;padding-top:14px;padding-bottom:14px}
+header.top img{height:52px;width:auto;border-radius:8px}
+.hero{background:#140F0F;color:#F6EFE6;padding:28px 0 80px}
+.hero .wrap{display:flex;flex-wrap:wrap;align-items:center;gap:28px 48px}
+.hero-text{flex:1 1 360px;display:flex;flex-direction:column;gap:14px}
+.eyebrow{margin:0;font-size:13px;letter-spacing:.2em;color:#C9A46A;font-weight:600}
+.hero h1{margin:0;font-size:clamp(40px,6vw,64px);line-height:1.05}
+.hero h1 em{color:#E0566E}
+.hero p.lede{margin:0;font-size:18px;line-height:1.6;color:#D9CEC2;max-width:540px}
+.hero-logo{flex:1 1 340px;max-width:560px;width:100%;border-radius:16px}
+.panel{margin-top:-44px;background:#FBF7F2;border:1px solid #E6D9CB;border-radius:20px;padding:20px;box-shadow:0 12px 32px rgba(20,15,15,.12);display:flex;flex-direction:column;gap:14px}
+.row{display:flex;flex-wrap:wrap;gap:12px;align-items:flex-end}
+.field{display:flex;flex-direction:column;gap:6px;flex:1 1 160px;min-width:0}
+.field.grow{flex:2 1 260px}
+.field label{font-size:14px;font-weight:600}
+.field input,.field select{height:48px;border:1px solid #CDBFB2;border-radius:12px;padding:0 12px;background:#fff;font:inherit;font-size:16px;color:#1A1414;width:100%}
+.search{position:relative}
+.search svg{position:absolute;left:14px;top:14px}
+.search input{padding-left:44px}
+.meta{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px}
+.meta p{margin:0;color:#4A3E3B;font-size:15px}
+.btn-ghost{min-height:44px;padding:0 18px;border:1.5px solid #CDBFB2;border-radius:999px;background:transparent;color:#8E1B2E;font:inherit;font-weight:600;font-size:14px;cursor:pointer}
+main{padding:28px 0 88px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:22px;margin-top:6px}
+.card{background:#FBF7F2;border:1px solid #E6D9CB;border-radius:20px;overflow:hidden;display:flex;flex-direction:column}
+.card .ph{position:relative;aspect-ratio:4/3;background:#2A1F1E}
+.card .ph img{width:100%;height:100%;object-fit:cover}
+.pill{position:absolute;background:#F6EFE6;color:#8E1B2E;font-size:12px;font-weight:700;letter-spacing:.08em;padding:6px 12px;border-radius:999px}
+.pill.tl{top:14px;left:14px}
+.pill.br{bottom:14px;right:14px;background:rgba(20,15,15,.78);color:#fff;letter-spacing:0;font-weight:600;font-size:13px}
+.card .body{padding:20px 22px 22px;display:flex;flex-direction:column;gap:9px;flex-grow:1}
+.price-row{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 12px}
+.price{margin:0;font-size:30px;color:#8E1B2E}
+.deal{margin:0;font-size:13px;font-weight:700;color:#1E6B45;background:#E3F1E8;padding:4px 10px;border-radius:999px}
+.card h2{margin:0;font-size:19px}
+.loc{margin:0;font-size:15px;color:#5A4C48;display:flex;gap:6px;align-items:flex-start}
+.loc svg{flex:none;margin-top:2px}
+.spec{margin:0;font-size:14px;color:#4A3E3B;border-top:1px solid #E6D9CB;padding-top:11px}
+.note{margin:0;font-size:13px;font-weight:600;color:#8A5A00}
+.btn-main{margin-top:auto;min-height:46px;border:none;border-radius:999px;background:#B3263E;color:#fff;font:inherit;font-weight:600;font-size:15px;cursor:pointer;text-decoration:none;display:flex;align-items:center;justify-content:center}
+.empty{background:#FBF7F2;border:1px dashed #CDBFB2;border-radius:20px;padding:44px 20px;text-align:center}
+.empty h2{margin:0 0 8px;font-size:22px}
+.empty p{margin:0;color:#4A3E3B}
+/* detail */
+.detail{margin-top:-44px;background:#FBF7F2;border:1px solid #E6D9CB;border-radius:24px;padding:22px;box-shadow:0 12px 32px rgba(20,15,15,.12);display:flex;flex-direction:column;gap:18px}
+.dgrid{display:flex;flex-wrap:wrap;gap:30px;align-items:flex-start}
+.gallery{flex:3 1 520px;min-width:0;display:flex;flex-direction:column;gap:10px}
+.stage{position:relative;aspect-ratio:4/3;border-radius:18px;overflow:hidden;background:#140F0F;touch-action:pan-y}
+.stage img{width:100%;height:100%;object-fit:contain}
+.nav{position:absolute;top:50%;transform:translateY(-50%);width:48px;height:48px;border-radius:50%;border:none;background:rgba(251,247,242,.92);color:#140F0F;cursor:pointer;display:flex;align-items:center;justify-content:center}
+.nav.prev{left:12px}.nav.next{right:12px}
+.counter{position:absolute;bottom:12px;right:12px;background:rgba(20,15,15,.78);color:#fff;font-size:13px;font-weight:600;padding:6px 12px;border-radius:999px}
+.cap{position:absolute;bottom:12px;left:12px;background:rgba(20,15,15,.78);color:#fff;font-size:13px;padding:6px 12px;border-radius:999px;max-width:60%}
+.thumbs{display:flex;gap:8px;overflow-x:auto;padding-bottom:4px}
+.thumbs button{flex:0 0 88px;height:66px;padding:0;border-radius:10px;overflow:hidden;cursor:pointer;background:#2A1F1E;border:3px solid transparent}
+.thumbs button[aria-current="true"]{border-color:#B3263E}
+.thumbs img{width:100%;height:100%;object-fit:cover}
+.info{flex:2 1 320px;min-width:0;display:flex;flex-direction:column;gap:13px}
+.info .tag{align-self:flex-start;background:#F3E3E5;color:#8E1B2E;font-size:12px;font-weight:700;letter-spacing:.08em;padding:6px 12px;border-radius:999px}
+.info h2{margin:0;font-size:34px;line-height:1.1}
+.info .addr{margin:0;font-size:16px;color:#5A4C48}
+.info .note{align-self:flex-start;background:#FBF0D9;padding:6px 12px;border-radius:999px;font-size:14px}
+.pricebox{display:flex;flex-direction:column;gap:4px;padding:14px 0;border-top:1px solid #E6D9CB;border-bottom:1px solid #E6D9CB}
+.pricebox small{font-size:13px;color:#5A4C48;font-weight:600}
+.pricebox .big{margin:0;font-size:40px;color:#8E1B2E;line-height:1.1}
+.pricebox .mv{margin:0;font-size:15px;color:#1E6B45;font-weight:600}
+.facts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.fact{background:#F6EFE6;border-radius:12px;padding:11px 14px}
+.fact small{display:block;font-size:12px;color:#5A4C48;font-weight:600}
+.fact b{display:block;margin-top:2px;font-size:16px}
+.contact{margin:0;background:#F6EFE6;border-radius:14px;padding:14px 16px;font-size:15px;line-height:1.5;color:#3D3230}
+.cta{background:#8E1B2E;color:#FFF6F0;padding:64px 0}
+.cta h2{margin:0 0 10px;font-size:clamp(30px,3.6vw,42px);line-height:1.1}
+.cta p{margin:0;font-size:17px;line-height:1.6;color:#F3D9DC;max-width:620px}
+footer{background:#140F0F;color:#A8958C;padding:36px 0;font-size:14px}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:16px}
+footer img{height:44px;width:auto;border-radius:6px;margin-bottom:10px}
+[hidden]{display:none!important}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap"><a href="#" aria-label="REDROSE listings home"><img src="assets/logo-mark.jpg" alt="Redrose"></a></div></header>
+
+<section class="hero"><div class="wrap">
+<div class="hero-text">
+<p class="eyebrow">LATEST LISTINGS · JOHOR</p>
+<h1 class="serif">Homes for <em>sale.</em></h1>
+<p class="lede">Selected homes from the REDROSE team. See one you like? Contact the agent who shared this page with you.</p>
+</div>
+<img class="hero-logo" src="assets/logo-full.jpg" alt="Redrose — Your Property, Our Priority">
+</div></section>
+
+<main><div class="wrap">
+
+<div id="listView">
+<form class="panel" role="search" aria-label="Search listings" onsubmit="return false">
+<div class="row">
+<div class="field grow"><label for="q">Search location</label>
+<div class="search"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#8A7A75" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
+<input id="q" type="search" placeholder="Street, taman or area" autocomplete="off"></div></div>
+<div class="field"><label for="fLoc">Location</label><select id="fLoc"><option value="">All locations</option></select></div>
+<div class="field"><label for="fPrice">Price</label><select id="fPrice">
+<option value="">Any price</option><option value="0-300000">Under RM300k</option><option value="0-500000">Under RM500k</option><option value="0-800000">Under RM800k</option><option value="800000-">RM800k &amp; above</option></select></div>
+<div class="field"><label for="fType">Property type</label><select id="fType"><option value="">All types</option></select></div>
+</div>
+<div class="meta"><p aria-live="polite"><strong id="count">0</strong> <span id="countLabel">listings</span> found</p>
+<button type="button" class="btn-ghost" id="clear">Clear filters</button></div>
+</form>
+<div class="empty" id="empty" hidden><h2>No matching listings.</h2><p>Try a different search, or ask the agent who shared this page. We can help you find one.</p></div>
+<div class="grid" id="grid"></div>
+</div>
+
+<div id="detailView" hidden></div>
+
+</div></main>
+
+<section class="cta"><div class="wrap">
+<h2 class="serif">Can't find the right one?</h2>
+<p>Tell the agent who shared this page your budget and preferred area. We'll help you find it.</p>
+</div></section>
+
+<footer><div class="wrap">
+<div><img src="assets/logo-mark.jpg" alt="Redrose"><div>One Dream Legacy · Branch Eagle Permas, Johor</div></div>
+<div>#ODJOHOR #ONEDREAMLEGACY</div>
+</div></footer>
+
+<script>
+(function(){
+const $=s=>document.querySelector(s);
+const PIN='<svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>';
+let L=[];
+const rm=n=>'RM'+Number(n).toLocaleString('en-MY');
+const rmK=n=>'RM'+Math.round(n/1000)+'K';
+const esc=s=>String(s==null?'':s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const loc=l=>[l.jalan,l.taman,l.kawasan].filter(Boolean).join(', ');
+const deal=l=>(l.nilaiPasaran&&l.nilaiPasaran>l.harga)?l.nilaiPasaran-l.harga:0;
+const spec=l=>[l.bilik!=null?l.bilik+' bed':null,l.bilikAir!=null?l.bilikAir+' bath':null,l.kp?Number(l.kp).toLocaleString('en-MY')+' sq ft':null,l.pegangan].filter(Boolean).join(' · ');
+
+function card(l){
+  const d=deal(l), cover=l.photos[0]||{};
+  return `<article class="card">
+  <div class="ph"><img src="${esc(cover.src)}" alt="${esc(l.jenis+', '+l.jalan+': '+(cover.caption||''))}" loading="lazy">
+  <span class="pill tl">${esc(l.tag||'')}</span><span class="pill br">${l.photos.length} photos</span></div>
+  <div class="body">
+  <div class="price-row"><p class="price serif">${rm(l.harga)}</p>${d?`<p class="deal">${rmK(d)} below market value</p>`:''}</div>
+  <h2>${esc(l.jenis)}</h2>
+  <p class="loc">${PIN}<span>${esc(loc(l))}</span></p>
+  <p class="spec">${esc(spec(l))}</p>
+  ${l.nota?`<p class="note">${esc(l.nota)}</p>`:''}
+  <a class="btn-main" href="#${encodeURIComponent(l.id)}">View photos &amp; details</a>
+  </div></article>`;
+}
+
+function fill(sel,vals){vals.forEach(v=>{const o=document.createElement('option');o.value=v;o.textContent=v;sel.appendChild(o);});}
+
+function render(){
+  const q=$('#q').value.trim().toLowerCase(), k=$('#fLoc').value, t=$('#fType').value, p=$('#fPrice').value;
+  let [lo,hi]=p?p.split('-'):['',''];lo=lo?+lo:0;hi=hi?+hi:Infinity;
+  const r=L.filter(l=>(!q||loc(l).toLowerCase().includes(q))&&(!k||l.kawasan===k)&&(!t||l.jenis===t)&&(!p||(l.harga>=lo&&l.harga<hi)));
+  $('#grid').innerHTML=r.map(card).join('');
+  $('#count').textContent=r.length;$('#countLabel').textContent=r.length===1?'listing':'listings';
+  $('#empty').hidden=r.length>0;
+}
+
+let cur=null, idx=0;
+function detail(l){
+  cur=l; idx=0;
+  const d=deal(l);
+  const facts=[['Bedrooms',l.bilik],['Bathrooms',l.bilikAir],['Built-up',l.kp?Number(l.kp).toLocaleString('en-MY')+' sq ft':null],['Land size',l.tanah],['Tenure',l.pegangan],['Lot type',l.lot]].filter(f=>f[1]!=null&&f[1]!=='');
+  $('#detailView').innerHTML=`<div class="detail">
+  <a class="btn-ghost" href="#" style="align-self:flex-start;display:inline-flex;align-items:center;text-decoration:none">← All listings</a>
+  <div class="dgrid">
+   <div class="gallery">
+    <div class="stage" id="stage"><img id="big" alt="">
+     <button class="nav prev" id="prev" aria-label="Previous photo"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 18l-6-6 6-6"/></svg></button>
+     <button class="nav next" id="next" aria-label="Next photo"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"/></svg></button>
+     <span class="cap" id="cap"></span><span class="counter" id="counter"></span></div>
+    <div class="thumbs" id="thumbs">${l.photos.map((ph,i)=>`<button type="button" data-i="${i}" aria-label="Photo ${i+1}: ${esc(ph.caption)}"><img src="${esc(ph.src)}" alt="" loading="lazy"></button>`).join('')}</div>
+   </div>
+   <div class="info">
+    <span class="tag">${esc(l.tag||'')}</span>
+    <h2 class="serif">${esc(l.jenis)}</h2>
+    <p class="addr">${esc(loc(l))}, Johor</p>
+    ${l.nota?`<p class="note">${esc(l.nota)}</p>`:''}
+    <div class="pricebox"><small>SELLING PRICE</small><p class="big serif">${rm(l.harga)}</p>${d?`<p class="mv">Market value ${rm(l.nilaiPasaran)} · ${rmK(d)} below market value</p>`:''}</div>
+    <div class="facts">${facts.map(f=>`<div class="fact"><small>${f[0]}</small><b>${esc(f[1])}</b></div>`).join('')}</div>
+    <p class="contact"><strong>Interested?</strong> Contact the agent who shared this page with you to ask about this home or arrange a viewing.</p>
+   </div>
+  </div></div>`;
+  $('#prev').onclick=()=>show(idx-1); $('#next').onclick=()=>show(idx+1);
+  $('#thumbs').onclick=e=>{const b=e.target.closest('button');if(b)show(+b.dataset.i);};
+  let x0=null; const st=$('#stage');
+  st.addEventListener('touchstart',e=>{x0=e.touches[0].clientX;},{passive:true});
+  st.addEventListener('touchend',e=>{if(x0==null)return;const dx=e.changedTouches[0].clientX-x0;if(Math.abs(dx)>40)show(idx+(dx<0?1:-1));x0=null;});
+  show(0);
+}
+function show(i){
+  const n=cur.photos.length; idx=((i%n)+n)%n; const ph=cur.photos[idx];
+  const big=$('#big'); big.src=ph.src; big.alt=cur.jenis+', '+cur.jalan+': '+ph.caption;
+  $('#cap').textContent=ph.caption; $('#counter').textContent=(idx+1)+' / '+n;
+  document.querySelectorAll('#thumbs button').forEach((b,j)=>b.setAttribute('aria-current',j===idx?'true':'false'));
+  const tb=document.querySelector('#thumbs button[aria-current="true"]'); if(tb) tb.scrollIntoView({block:'nearest',inline:'nearest'});
+}
+
+function route(){
+  const id=decodeURIComponent(location.hash.slice(1));
+  const l=id&&L.find(x=>x.id===id);
+  $('#listView').hidden=!!l; $('#detailView').hidden=!l;
+  if(l){detail(l); document.title=l.jenis+' · '+l.kawasan+' — REDROSE'; window.scrollTo(0,document.querySelector('main').offsetTop-80);}
+  else {cur=null; document.title='REDROSE — Homes for sale in Johor';}
+}
+document.addEventListener('keydown',e=>{if(!cur)return;if(e.key==='ArrowLeft')show(idx-1);if(e.key==='ArrowRight')show(idx+1);});
+
+['#q','#fLoc','#fType','#fPrice'].forEach(s=>$(s).addEventListener('input',render));
+$('#clear').onclick=()=>{$('#q').value='';$('#fLoc').value='';$('#fType').value='';$('#fPrice').value='';render();};
+window.addEventListener('hashchange',route);
+
+fetch('listings.json',{cache:'no-cache'}).then(r=>r.json()).then(data=>{
+  L=data;
+  fill($('#fLoc'),[...new Set(L.map(l=>l.kawasan))].sort());
+  fill($('#fType'),[...new Set(L.map(l=>l.jenis))].sort());
+  render(); route();
+}).catch(()=>{$('#grid').innerHTML='<div class="empty"><h2>Listings could not load.</h2><p>Please refresh the page.</p></div>';});
+})();
+</script>
+</body>
+</html>
